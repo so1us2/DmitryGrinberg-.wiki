@@ -5,7 +5,7 @@ Welcome to the DmitryGrinberg- wiki!
 Some of Dmitry's projects include:
 
 	
-1, rePalm PalmOS on new hardware!
+1. rePalm PalmOS on new hardware!
 Update: Apr 5, 2020
 
  	
